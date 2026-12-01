@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.sqlite
+*.sqlite-*
+*.db
+History
+History-*
+exports/
+private_data/
+build/
+dist/
+*.spec

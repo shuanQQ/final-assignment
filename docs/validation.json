@@ -1,0 +1,93 @@
+{
+  "software": "HistoryLens 1.0",
+  "tested_utc": "2026-12-01T17:52:50.702993+00:00",
+  "environment": {
+    "python": "3.14.6",
+    "platform": "Windows"
+  },
+  "unit_tests": 19,
+  "unit_test_result": "passed",
+  "datasets": {
+    "synthetic": 8,
+    "previous_browser_experiment": 13
+  },
+  "checks": [
+    {
+      "dataset": "synthetic",
+      "case": "all",
+      "expected": 8,
+      "actual": 8,
+      "csv_data_rows": 8,
+      "input_hash_unchanged": true,
+      "csv_hash_verified": true
+    },
+    {
+      "dataset": "synthetic",
+      "case": "keyword_sqlite",
+      "expected": 5,
+      "actual": 5,
+      "csv_data_rows": 5,
+      "input_hash_unchanged": true,
+      "csv_hash_verified": true
+    },
+    {
+      "dataset": "synthetic",
+      "case": "day_2026_12_01",
+      "expected": 7,
+      "actual": 7,
+      "csv_data_rows": 7,
+      "input_hash_unchanged": true,
+      "csv_hash_verified": true
+    },
+    {
+      "dataset": "synthetic",
+      "case": "combined",
+      "expected": 4,
+      "actual": 4,
+      "csv_data_rows": 4,
+      "input_hash_unchanged": true,
+      "csv_hash_verified": true
+    },
+    {
+      "dataset": "previous_browser_experiment",
+      "case": "all",
+      "expected": 13,
+      "actual": 13,
+      "csv_data_rows": 13,
+      "input_hash_unchanged": true,
+      "csv_hash_verified": true
+    },
+    {
+      "dataset": "previous_browser_experiment",
+      "case": "keyword_sqlite",
+      "expected": 6,
+      "actual": 6,
+      "csv_data_rows": 6,
+      "input_hash_unchanged": true,
+      "csv_hash_verified": true
+    },
+    {
+      "dataset": "previous_browser_experiment",
+      "case": "day_2026_12_01",
+      "expected": 13,
+      "actual": 13,
+      "csv_data_rows": 13,
+      "input_hash_unchanged": true,
+      "csv_hash_verified": true
+    },
+    {
+      "dataset": "previous_browser_experiment",
+      "case": "combined",
+      "expected": 6,
+      "actual": 6,
+      "csv_data_rows": 6,
+      "input_hash_unchanged": true,
+      "csv_hash_verified": true
+    }
+  ],
+  "gui_observed": {
+    "all_records": 8,
+    "keyword_sql": 5,
+    "details": "opened"
+  }
+}

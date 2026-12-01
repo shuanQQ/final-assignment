@@ -1,0 +1,24 @@
+test_abnormal_timestamp (test_forensics.ForensicsTests.test_abnormal_timestamp) ... ok
+test_active_wal_rejected (test_forensics.ForensicsTests.test_active_wal_rejected) ... ok
+test_corrupt_and_wrong_schema (test_forensics.ForensicsTests.test_corrupt_and_wrong_schema) ... ok
+test_dates_inclusive (test_forensics.ForensicsTests.test_dates_inclusive) ... ok
+test_domain_statistics_and_repeated_url (test_forensics.ForensicsTests.test_domain_statistics_and_repeated_url) ... ok
+test_empty_database (test_forensics.ForensicsTests.test_empty_database) ... ok
+test_export_audit_and_row_count (test_forensics.ForensicsTests.test_export_audit_and_row_count) ... ok
+test_export_cannot_overwrite_evidence (test_forensics.ForensicsTests.test_export_cannot_overwrite_evidence) ... ok
+test_formula_protection (test_forensics.ForensicsTests.test_formula_protection) ... ok
+test_hardlink_cannot_overwrite_evidence (test_forensics.ForensicsTests.test_hardlink_cannot_overwrite_evidence) ... ok
+test_invalid_dates (test_forensics.ForensicsTests.test_invalid_dates) ... ok
+test_keyword_and_combined_filter (test_forensics.ForensicsTests.test_keyword_and_combined_filter) ... ok
+test_limit_is_explicit (test_forensics.ForensicsTests.test_limit_is_explicit) ... ok
+test_load_and_readonly_hash (test_forensics.ForensicsTests.test_load_and_readonly_hash) ... ok
+test_source_change_blocks_export (test_forensics.ForensicsTests.test_source_change_blocks_export) ... ok
+test_async_load_filter_and_reset (test_gui.GuiTests.test_async_load_filter_and_reset) ... ok
+test_detail_dialog (test_gui.GuiTests.test_detail_dialog) ... ok
+test_export_button_handler (test_gui.GuiTests.test_export_button_handler) ... ok
+test_invalid_filter_keeps_previous_results (test_gui.GuiTests.test_invalid_filter_keeps_previous_results) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 1.793s
+
+OK
